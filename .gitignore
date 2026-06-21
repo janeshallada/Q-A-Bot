@@ -1,0 +1,36 @@
+# ============================================================
+# .gitignore — BookExpert RAG Pipeline
+# ============================================================
+
+# ---- Environment & Secrets ----
+.env                        # Contains real API keys — never commit this
+
+# ---- Python Virtual Environment ----
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ---- Vector Database (auto-generated on first ingest) ----
+# The db/ folder is generated locally by running ingest.py.
+# Re-indexing is fast; we do not commit large binary ChromaDB files.
+db/
+
+# ---- OS & Editor Artifacts ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- Logs ----
+*.log
+logs/

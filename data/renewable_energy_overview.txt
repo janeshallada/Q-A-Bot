@@ -1,0 +1,82 @@
+RENEWABLE ENERGY: GLOBAL OVERVIEW AND TECHNOLOGY OUTLOOK
+A Technical Summary — International Energy Agency Perspective, 2024
+================================================================
+
+INTRODUCTION
+
+The global energy transition is accelerating at an unprecedented pace. Renewable energy
+sources — solar photovoltaic (PV), wind, hydropower, geothermal, and biomass — accounted
+for 30% of global electricity generation in 2023, up from 22% in 2015. The cost
+reductions achieved in solar and wind technology over the past decade represent one of
+the most dramatic deflationary trends ever observed in an energy technology.
+
+SOLAR PHOTOVOLTAIC (PV)
+
+Solar PV is now the cheapest source of new electricity generation in history. The
+levelised cost of electricity (LCOE) for utility-scale solar fell from USD 0.37/kWh in
+2010 to USD 0.049/kWh in 2023 — a decline of 87% in thirteen years. This cost collapse
+was driven by: manufacturing scale (global panel production capacity exceeded 1,000 GW
+in 2023); efficiency improvements (commercial monocrystalline silicon cells now achieve
+22–24% efficiency, up from 15% in 2010); and the learning rate of approximately 23%
+per doubling of cumulative capacity.
+
+Global installed solar PV capacity reached 1,419 GW at the end of 2023. China is the
+dominant manufacturer, producing approximately 80% of global solar panels, and the
+dominant installer, accounting for 48% of new capacity additions in 2023. India has
+emerged as the third-largest market, targeting 500 GW of renewable energy capacity by 2030.
+
+Perovskite solar cells represent the most promising emerging technology. Laboratory
+efficiencies have reached 29.1% for perovskite-silicon tandem cells as of 2024.
+Commercial deployment is expected by 2026–2028, pending resolution of stability
+and lead content challenges.
+
+WIND ENERGY
+
+Wind power supplied approximately 2,300 TWh of electricity globally in 2023 — about
+7% of world electricity demand. Onshore wind remains the most cost-competitive renewable
+technology in resource-rich regions, with LCOE as low as USD 0.024/kWh in Brazil,
+Texas, and parts of northern Europe.
+
+Offshore wind is growing rapidly despite higher costs (LCOE: USD 0.08–0.14/kWh).
+The United Kingdom has the world's largest installed offshore wind capacity (14.7 GW),
+followed by China (13.4 GW) and Germany (8.5 GW). Floating offshore wind platforms
+unlock access to deeper waters where fixed-bottom installations are infeasible,
+potentially multiplying the addressable resource by a factor of three globally.
+
+Turbine capacity continues to scale upward. Commercial offshore turbines now routinely
+reach 12–15 MW nameplate capacity, with swept diameters exceeding 220 metres. Vestas,
+Siemens Gamesa, and CSSC-Haizhuang are the leading manufacturers for offshore applications.
+
+GRID INTEGRATION AND STORAGE
+
+The intermittent nature of solar and wind generation creates grid integration challenges
+at high penetration levels. Battery energy storage systems (BESS), primarily lithium-ion,
+have become the primary short-duration balancing mechanism. Global installed BESS capacity
+reached 185 GW/h in 2023, with costs falling below USD 150/kWh for grid-scale systems.
+
+Pumped hydroelectric storage remains the dominant long-duration storage technology,
+accounting for 92% of global installed energy storage capacity (1,392 GW). However,
+geographic constraints limit expansion potential. Emerging long-duration storage
+technologies — iron-air batteries, compressed air energy storage, and green hydrogen —
+are progressing through pilot and demonstration phases.
+
+Green hydrogen, produced via electrolysis powered by renewable electricity, is gaining
+attention as a seasonal storage medium and decarbonisation pathway for hard-to-electrify
+sectors (steel, cement, shipping, aviation). Current green hydrogen production costs of
+USD 4–8/kg are projected to fall to USD 1–2/kg by 2030 at scale, at which point
+competitiveness with natural gas-derived hydrogen becomes achievable.
+
+POLICY LANDSCAPE
+
+The US Inflation Reduction Act (2022) committed USD 369 billion to clean energy over
+a decade — the largest climate investment in US history. The EU's REPowerEU plan
+targets 42.5% renewable electricity by 2030. India's Production Linked Incentive scheme
+for solar manufacturing aims to establish 65 GW of domestic module production capacity.
+
+CONCLUSION
+
+The economics of renewable energy are now decisively favourable over new fossil fuel
+generation in most markets. The remaining challenges are primarily systemic: grid
+infrastructure modernisation, long-duration storage deployment, supply chain
+diversification, and policy consistency. Meeting the IEA's Net Zero Emissions by 2050
+scenario requires tripling global renewable capacity to 11,000 GW by 2030.

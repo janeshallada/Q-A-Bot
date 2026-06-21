@@ -1,0 +1,27 @@
+# ============================================================
+# BookExpert RAG Pipeline — Python Dependencies
+# Python 3.11 or higher required
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# --- LLM & Embeddings (Google Gemini - new SDK) ---
+google-genai>=1.0.0
+
+# --- Vector Database ---
+chromadb>=0.5.0
+
+# --- Document Parsing ---
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# --- Environment Management ---
+python-dotenv>=1.0.1
+
+# --- Progress Bars ---
+tqdm>=4.66.0
+
+# --- Web UI (Optional Bonus) ---
+streamlit>=1.30.0
+
+# --- Testing ---
+pytest>=8.0.0

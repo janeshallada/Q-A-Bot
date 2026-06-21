@@ -1,0 +1,90 @@
+SPACE EXPLORATION: MILESTONES, MISSIONS, AND FUTURE TRAJECTORIES
+A Comprehensive Summary — Prepared by the Aerospace Research Foundation, 2024
+================================================================
+
+INTRODUCTION
+
+The 21st century has seen a renaissance in space exploration driven by a convergence
+of government ambition and commercial innovation. The entry of private companies —
+SpaceX, Blue Origin, Rocket Lab, and others — has dramatically reduced launch costs,
+democratising access to orbit and enabling a new era of scientific and commercial missions.
+
+THE COMMERCIAL LAUNCH REVOLUTION
+
+SpaceX's Falcon 9 rocket has become the workhorse of the modern launch industry, achieving
+303 consecutive successful missions as of mid-2024. The reusable first-stage booster —
+a technology that was widely considered impractical before SpaceX demonstrated it — has
+reduced launch costs from approximately USD 54,000/kg (Space Shuttle era) to under
+USD 2,700/kg for Falcon 9. The Falcon Heavy, with a payload capacity of 63,800 kg to
+low Earth orbit (LEO), remains the most capable operational rocket in the world.
+
+Starship, SpaceX's next-generation fully reusable launch vehicle, is designed to carry
+100–150 tonnes to LEO at a target marginal cost of under USD 100/kg. After two rapid
+unscheduled disassemblies in 2023, the third integrated flight test in March 2024 achieved
+all primary objectives including controlled splashdown of both the Super Heavy booster
+and the Starship upper stage. Starship is central to NASA's Artemis programme for
+lunar surface access.
+
+ARTEMIS AND THE RETURN TO THE MOON
+
+NASA's Artemis programme aims to return humans to the lunar surface for the first time
+since Apollo 17 in 1972. Artemis I (2022) successfully flew the Space Launch System (SLS)
+rocket and Orion spacecraft on an uncrewed lunar flyby, validating the architecture.
+Artemis II, planned for late 2025, will carry four astronauts on a lunar flyby without
+landing. Artemis III, targeting 2026, will land two astronauts at the lunar south pole —
+a first for any crewed mission.
+
+The lunar south pole is scientifically significant because permanently shadowed craters
+contain water ice deposits confirmed by the LCROSS impact mission and the Chandrayaan-1
+orbiter. In-situ resource utilisation (ISRU) — extracting water and converting it to
+rocket propellant (liquid hydrogen and liquid oxygen) — could dramatically reduce the
+cost and logistical complexity of sustained lunar operations.
+
+China's CNSA is pursuing an independent lunar programme. Chang'e-6 (2024) successfully
+collected and returned 1.9 kg of samples from the far side of the Moon — a historic first
+that no other agency has achieved. China aims for a crewed lunar landing by 2030.
+
+MARS EXPLORATION
+
+Mars remains the primary destination for robotic scientific exploration. NASA's Perseverance
+rover, operating in Jezero Crater since February 2021, has collected 23 rock core samples
+with biosignature preservation potential. The Mars Sample Return (MSR) mission, a joint
+NASA-ESA initiative, aims to retrieve these samples by 2040.
+
+The Ingenuity helicopter, deployed from Perseverance, completed 72 flights before a
+rotor blade failure in January 2024. Its success validated the concept of aerial
+reconnaissance on Mars and has influenced the design of the Dragonfly mission to Titan.
+
+SpaceX's long-term goal is Mars colonisation. Elon Musk has outlined a plan for
+Starship to carry 100 passengers per trip to Mars, with the ambition of establishing
+a self-sustaining city of one million people within 20–30 years. Independent engineers
+estimate this timeline as optimistic by at least a factor of three, citing life support,
+radiation shielding, and propellant production challenges.
+
+JAMES WEBB SPACE TELESCOPE
+
+Launched in December 2021, the James Webb Space Telescope (JWST) has transformed
+observational astronomy. Operating at the Sun-Earth L2 Lagrange point, JWST's
+6.5-metre primary mirror and infrared instruments enable observations of unprecedented
+depth and resolution. Key early findings include: detection of CO₂ in the atmosphere of
+exoplanet WASP-39b (the first definitive atmospheric carbon detection on an exoplanet);
+imaging of the Cartwheel Galaxy revealing detailed ring structure; and photometric
+identification of galaxy candidates at redshift z > 16, potentially pushing back
+the epoch of first galaxy formation to within 300 million years of the Big Bang.
+
+COMMERCIAL SPACE STATIONS AND LOW EARTH ORBIT
+
+The International Space Station (ISS), continuously inhabited since November 2000,
+is planned for deorbit by 2030. NASA has awarded contracts to Axiom Space, Voyager Space
+(Starlab), and Blue Origin (Orbital Reef) to develop commercial successor stations.
+Axiom has already attached a private module to the ISS and is developing its standalone
+station for deployment in the late 2020s.
+
+CONCLUSION
+
+Space exploration is entering a period of extraordinary activity. The commercial sector
+is driving cost reductions that are expanding access; international competition — particularly
+between the US and China — is accelerating timelines; and scientific instruments like JWST
+are delivering discoveries at a pace that is challenging theoretical models across cosmology,
+planetary science, and astrobiology. The next decade will likely see humans return to the
+Moon, the first Mars sample return, and the proliferation of commercial orbital infrastructure.
